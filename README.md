@@ -8,8 +8,7 @@ This repository documents the live web quality assurance (QA) findings, defect r
 
 | Metric | Count | Details |
 | :--- | :---: | :--- |
-| **Total Submitted Entries** | **57** | Original numbered entries (`#1`–`#57`) |
-| **Unique Trello Cards** | **54** | Deduplicated active cards (`3` duplicate entries noted) |
+| **Total Trello Cards** | **54** | Deduplicated live web QA cards (`#1`–`#54`) |
 | **Bug Reports** | **41** | Functional, UI/UX, API, data-sync, and security issues |
 | **Improvements** | **13** | Workflow, admin tooling, performance, and privacy enhancements |
 | **Target Environment** | **Web (Live)** | Production web storefront & admin portal (`[100][live]`) |
@@ -18,7 +17,7 @@ This repository documents the live web quality assurance (QA) findings, defect r
 
 ## Summary by Category
 
-### Bug Reports (`41` Unique Cards)
+### Bug Reports (`41` Cards)
 
 | Functional Area | Count | Details |
 | :--- | :---: | :--- |
@@ -29,7 +28,7 @@ This repository documents the live web quality assurance (QA) findings, defect r
 | Area Representatives, Customers, Suppliers & Payments | 9 | [View Section](BUG_REPORTS.md#5-area-representatives-customers-suppliers--payments) |
 | Dashboard, Live Visitors & Audit Logs | 6 | [View Section](BUG_REPORTS.md#6-dashboard-live-visitors--audit-logs) |
 
-### Improvements (`13` Unique Cards)
+### Improvements (`13` Cards)
 
 | Functional Area | Count | Details |
 | :--- | :---: | :--- |
@@ -43,6 +42,6 @@ This repository documents the live web quality assurance (QA) findings, defect r
 
 | File | Description |
 | :--- | :--- |
-| [`BUG_REPORTS.md`](BUG_REPORTS.md) | All **41 unique bug reports** organized by functional module with Trello links |
-| [`IMPROVEMENTS.md`](IMPROVEMENTS.md) | All **13 unique improvements** organized by functional area with Trello links |
-| [`ALL_CARDS.md`](ALL_CARDS.md) | Complete chronological index (`#1`–`#57`) preserving original numbering and marking **3 duplicate entries** |
+| [`BUG_REPORTS.md`](BUG_REPORTS.md) | All **41 bug reports** organized by functional module with Trello links |
+| [`IMPROVEMENTS.md`](IMPROVEMENTS.md) | All **13 improvements** organized by functional area with Trello links |
+| [`ALL_CARDS.md`](ALL_CARDS.md) | Complete chronological index of all **54 cards** with Trello links |
